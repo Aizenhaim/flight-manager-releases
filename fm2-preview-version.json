@@ -1,9 +1,9 @@
 {
-  "versionCode": 70,
-  "versionName": "1.11.1-preview11",
-  "apkUrl": "https://github.com/Aizenhaim/flight-manager-releases/releases/download/fm2-preview-v1.11.1-preview11/FM2-test-v1.11.1-preview11.apk",
-  "sha256": "8f5c626e846fc6d131c48667dce79e27aa47368ba0ca97dd2625d423ae3a27e2",
-  "notes": "Значки в шапке прижаты к правому краю. Промежуток OpenSky — Аэроэкспресс сохранён. Новый цветной значок экипажа — человек в авиационной форме. Работа с часами и основной релиз не меняются.",
+  "versionCode": 72,
+  "versionName": "1.11.3-preview1",
+  "apkUrl": "https://github.com/Aizenhaim/flight-manager-releases/releases/download/fm2-preview-v1.11.3-preview1/FM2-test-v1.11.3-preview1.apk",
+  "sha256": "e1399f4f97728624a13c516238b00b7dbd24993a277b32507efd8f989aabec58",
+  "notes": "В разделе «Налёт → Маршруты» нажатие на маршрут открывает даты и номера всех его рейсов из истории, от последнего к первому. Несколько рейсов за один день сохраняются отдельными строками.",
   "applicationId": "ru.flightmanager.two.debug",
   "channel": "preview"
 }

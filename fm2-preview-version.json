@@ -1,9 +1,9 @@
 {
-  "versionCode": 72,
-  "versionName": "1.11.3-preview1",
-  "apkUrl": "https://github.com/Aizenhaim/flight-manager-releases/releases/download/fm2-preview-v1.11.3-preview1/FM2-test-v1.11.3-preview1.apk",
-  "sha256": "e1399f4f97728624a13c516238b00b7dbd24993a277b32507efd8f989aabec58",
-  "notes": "В разделе «Налёт → Маршруты» нажатие на маршрут открывает даты и номера всех его рейсов из истории, от последнего к первому. Несколько рейсов за один день сохраняются отдельными строками.",
+  "versionCode": 73,
+  "versionName": "1.11.3-preview2",
+  "apkUrl": "https://github.com/Aizenhaim/flight-manager-releases/releases/download/fm2-preview-v1.11.3-preview2/FM2-test-v1.11.3-preview2.apk",
+  "sha256": "0eab09516bf51b9e8bd29e0ef85e400b89064442e403cfcf745d7eb47196f241",
+  "notes": "В разделе «Налёт → Маршруты» в списке рейсов добавлены тип ВС и бортовой номер из истории. Даты и номера рейсов по-прежнему идут от последнего к первому; если тип или борт не сохранены, показан прочерк.",
   "applicationId": "ru.flightmanager.two.debug",
   "channel": "preview"
 }
